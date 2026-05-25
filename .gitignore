@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+workspace/
+generated-playwright/
+generated-playwright-sample/
+node_modules/
+playwright-report/
+test-results/

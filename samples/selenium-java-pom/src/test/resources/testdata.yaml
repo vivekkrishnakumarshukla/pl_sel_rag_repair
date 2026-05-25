@@ -1,0 +1,16 @@
+baseUrl: "https://www.saucedemo.com"
+users:
+  valid:
+    username: "standard_user"
+    password: "secret_sauce"
+  invalid:
+    - username: "locked_out_user"
+      password: "secret_sauce"
+      expectedError: "locked out"
+    - username: "wrong_user"
+      password: "wrong_password"
+      expectedError: "Username and password do not match"
+products:
+  backpack:
+    name: "Sauce Labs Backpack"
+    expectedCartCount: "1"
